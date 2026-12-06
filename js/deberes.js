@@ -1,5 +1,5 @@
 /* =========================================================
-   DEBERES.html - lógica de la aplicación
+   DEBERES.html - apartado para apuntes de tareas
    - Render de asignaturas y periodos de EXPECTATIVAS
    - Formularios para rellenar todo desde el HTML
    - Sincronización tarea <-> periodo
