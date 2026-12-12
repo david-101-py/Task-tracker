@@ -1,0 +1,26 @@
+.button {
+    background-color: green;
+
+    width: 500px;
+    height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    margin-top: 5%;
+    margin-left: 5%;
+
+    border: 10px solid black;
+    border-radius: 15%;
+
+    cursor: pointer;
+}
+
+.href {
+    text-decoration: solid;
+    color: black;
+    font-size: 80px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+}

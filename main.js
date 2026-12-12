@@ -14,10 +14,6 @@ function createWindow() {
     width: 1200,
     height: 800,
     icon: path.join(__dirname, 'assets/TASK_TRACKER_logo.ico'),
-    webPreferences: {
-      nodeIntegration: true,
-      contextIsolation: false
-    }
   });
 
   // Oculta la barra superior clásica (Archivo, Editar, Ver...)
@@ -28,7 +24,9 @@ function createWindow() {
 
   // Busca actualizaciones en GitHub y las descarga en segundo plano
   win.once('ready-to-show', () => {
+  if (app.isPackaged) {
     autoUpdater.checkForUpdatesAndNotify();
+  }
   });
 }
 

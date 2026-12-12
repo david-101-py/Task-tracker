@@ -16,7 +16,8 @@
     },
     "files": [
       "main.js",
-      "src/**/*"
+      "src/**/*",
+      "assets/**/*"
     ],
     "win": {
       "target": "nsis",
