@@ -1,36 +1,34 @@
 ## FINALIDAD
-Esta es una carpeta en la que voy apuntando las tareas del instituto que tengo que hacer. El objetivo de esto es tenerlo todo más ordenado y más al alcance de mi edición.
+Aplicación con html-css-js y base de datos json (en scr/) cuya finalidad es permitir al usuario que organice sus tareas, proyectos y pruebas con parámetros especializados por convenencia.
 
 ## DISTRIBUCIÓN
-Se separan los trabajos de los exámenes y de los deberes para que el usuario tome nota de manera más ordenada y se puedan usar diseños más complejos y específicos.
-Cada archivo tendrá una diferente especificación y con lo cual cada uno tendrá su propio diseño.
+Un `html principal` orquesta tres html's que sirven para apuntar cada cosa en su sitio y teniendo en cuenta parámetros personalizados.
+Es decir, cada archivo tendrá una diferente especificación y con lo cual cada uno tendrá su propio diseño.
+Por el momento, cada tipo de lenguaje está en una carpeta (src/css; src/html; src/js; src/data) y todos se entrelazan entre sí y main_gui los orquesta.
 
 ## COSAS EN COMÚN
 Los tres archivos...
-- están ordenados de tal manera que salen siempre todas las asignaturas.
-- tienen apartados extra personalizados (ej. ESXPECTATIVAS en DEBERES).
+- el mismo estilo de barra de título (imagen, nombre, utilidades personalizadas y modo oscuro/blanco)
+- el mismo diseño gráfico: fuente de letra, efectos, tamaños y comportamiento
 
 ## DEBERES
-- Tiene un apartado en cada asignatura
-- Dentro de cada uno sale la urgencia para cada tarea
-- Las tareas están ordenadas por importancia de mayor a menor
+- Las tareas están clasificadas eb grupos
+- Las tareas están ordenadas manualmente por el usuario
 - Hay un último apartado para las expectativas de cada x tiempo para ver un seguimiento
 
-## EXÁMENES
+- Por añadir:
+> Las tareas y los grupos se pueden ordenar arrastrándolos    
+> Hay un botón para crear un nuevo grupo  
+> Cada tarea tiene información adicional y se accede al dar doble click al nombre (diseñar antes)
+
+## EXÁMENES (por hacer)
 - Tiene un apartado en cada asignatura
 - El nombre está definido por lo que entra y luego la fecha
 
-## TRABAJOS
+## TRABAJOS (por hacer)
 - Tiene un apartado en cada asignatura
 - El nombre está definido por el título del trabajo y la fecha límite
 
-## FUTURAS IDEAS
-- Se hará un html dedicado a cada uno de los tres apartados (archivos html: DEBERES, EXÁMENES y TRABAJOS) con formularios y base de datos simple json.
-- Se hará un html que sirva de interfaz principal para acceder a los tres desde ahí
-- En los exámenes al hacer el html se pondrá en estilo de tabla ordenada por fecha o/y en una línea de tiempo
-- En los trabajos una tabla con el nombre, la fecha límite, la asignatura y el tiempo estimado de duración
-- En un lejano futuro se hará un servidor 100% gratuito para que pueda usarlo desde el móvil
-
 ## NO HACER
-- Cambiar el contenido de los archivos con extensión .txt o su distribución
-- Instalar algo sin mi previo aviso
+- Instalar dependencias sin mi previo aviso
+- Hacer pruebas fuera de la carpeta
