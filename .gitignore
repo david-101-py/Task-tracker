@@ -2,3 +2,4 @@ dev-notes*
 node_modules/
 dist/
 *.log
+.vscode

@@ -26,84 +26,71 @@
       {
         nombre: "MATEMÁTICAS",
         bloques: {
-          urgente: [task("t_mat_1", "Escribir correo para lo que hay que hacer esta semana.")],
-          estaSemana: [
-            task("t_mat_2", "Copiar lo de la semana pasada."),
-            task("t_mat_3", "Copiar lo de esta semana."),
-            task("t_mat_4", "Escribir al profe para buscar una solución para lo de la última semana.")
-          ],
-          semanaQueViene: [task("t_mat_5", "Hablar con Lily para que me vaya diciendo lo que van haciendo cada día.")]
+          urgente: [],
+          estaSemana: [],
+          semanaQueViene: []
         }
       },
       {
         nombre: "LENGUA",
         bloques: {
-          urgente: [task("t_len_1", "Leer Don Juan Tenorio.")],
-          estaSemana: [
-            task("t_len_2", "Hacer lo de la semana pasada."),
-            task("t_len_3", "Hacer lo de esta semana."),
-            task("t_len_4", "Escribir a Milagros sobre las dificultades."),
-            task("t_len_5", "Mirar ideas para el cuaderno creativo."),
-            task("t_len_6", "Estudiar.")
-          ],
-          semanaQueViene: [task("t_len_7", "Seguir con las tareas diarias."), task("t_len_8", "Estudiar.")]
+          urgente: [],
+          estaSemana: [],
+          semanaQueViene: []
         }
       },
-      { nombre: "INGLÉS", bloques: { urgente: [], estaSemana: [], semanaQueViene: [] } },
-      { nombre: "ALEMÁN", bloques: { urgente: [], estaSemana: [], semanaQueViene: [] } },
+      { nombre: "INGLÉS",
+        bloques: {
+          urgente: [],
+          estaSemana: [],
+          semanaQueViene: []
+        }
+      },
+      { nombre: "ALEMÁN",
+        bloques: {
+          urgente: [],
+          estaSemana: [],
+          semanaQueViene: []
+        }
+      },
       {
         nombre: "FÍSICA Y QUÍMICA",
         bloques: {
           urgente: [],
-          estaSemana: [task("t_fis_1", "Avanzar con ejercicios y temario.")],
-          semanaQueViene: [task("t_fis_2", "Avanzar con ejercicios y temario.")]
+          estaSemana: [],
+          semanaQueViene: []
         }
       },
       {
         nombre: "BIOLOGÍA Y GEOLOGÍA",
         bloques: {
           urgente: [],
-          estaSemana: [
-            {
-              id: "t_bio_1",
-              texto: "Hacer trabajos:",
-              hecha: false,
-              subtareas: [
-                task("t_bio_1_1", "1"),
-                task("t_bio_1_2", "2"),
-                task("t_bio_1_3", "3"),
-                task("t_bio_1_4", "4")
-              ]
-            }
-          ],
-          semanaQueViene: [
-            task("t_bio_2", "Hacer lo que me mande hacer para la semana."),
-            task("t_bio_3", "Estudiar.")
-          ]
+          estaSemana: [],
+          semanaQueViene: []
         }
       },
       {
         nombre: "GEOGRAFÍA E HISTORIA",
         bloques: {
           urgente: [],
-          estaSemana: [task("t_geo_1", "Estudiar.")],
-          semanaQueViene: [task("t_geo_2", "Estudiar.")]
+          estaSemana: [],
+          semanaQueViene: []
         }
       },
       {
         nombre: "UNIÓN EUROPEA",
         bloques: {
           urgente: [],
-          estaSemana: [task("t_ue_1", "Avanzar con el trabajo de Alemania en la UE.")],
-          semanaQueViene: [task("t_ue_2", "Avanzar con el trabajo de Alemania en la UE.")]
+          estaSemana: [],
+          semanaQueViene: []
         }
       },
       {
         nombre: "EDUCACIÓN FÍSICA",
         bloques: {
           urgente: [],
-          estaSemana: [task("t_ef_1", "Practicar al menos 2 veces lo de Mobility Flow.")],
-          semanaQueViene: [task("t_ef_2", "Practicar al menos 2 veces lo de Mobility Flow.")]
+          estaSemana: [],
+          semanaQueViene: []
         }
       }
     ],
