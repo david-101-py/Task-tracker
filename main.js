@@ -20,7 +20,7 @@ function createWindow() {
   win.setMenuBarVisibility(false);
 
   // Carga la pantalla principal (cambia esta ruta si en el futuro renombras el archivo)
-  win.loadFile(path.join(__dirname, 'src/main_gui.html'));
+  win.loadFile(path.join(__dirname, 'src/index.html'));
 
   // Busca actualizaciones en GitHub y las descarga en segundo plano
   win.once('ready-to-show', () => {

@@ -10,7 +10,8 @@
   "use strict";
 
   var STORAGE_KEY = "deberes_data_v1";
-  var THEME_KEY = "deberes_theme";
+  var THEME_KEY = "task_tracker_theme";
+  var LEGACY_THEME_KEY = "deberes_theme";
 
   var BLOCKS = [
     ["urgente", "¡Urgente!"],
@@ -266,10 +267,29 @@
     if (btn) btn.textContent = t === "dark" ? "Modo claro" : "Modo oscuro";
   }
 
+  function readTheme() {
+    var theme = null;
+    try {
+      theme = localStorage.getItem(THEME_KEY);
+      if (theme !== "dark" && theme !== "light") {
+        theme = localStorage.getItem(LEGACY_THEME_KEY);
+        if (theme !== "dark" && theme !== "light") theme = "dark";
+        localStorage.setItem(THEME_KEY, theme);
+      }
+    } catch (e) {
+      console.error("No se pudo leer o guardar el tema compartido.", e);
+    }
+    return theme === "dark" || theme === "light" ? theme : "dark";
+  }
+
   function toggleTheme() {
     var cur = document.documentElement.getAttribute("data-theme");
     var next = cur === "dark" ? "light" : "dark";
-    try { localStorage.setItem(THEME_KEY, next); } catch (e) {}
+    try {
+      localStorage.setItem(THEME_KEY, next);
+    } catch (e) {
+      console.error("No se pudo guardar el tema compartido.", e);
+    }
     applyTheme(next);
   }
 
@@ -823,7 +843,7 @@
   }
 
   function init() {
-    applyTheme(localStorage.getItem(THEME_KEY) || "dark");
+    applyTheme(readTheme());
     bindToolbar();
 
     var stored = null;

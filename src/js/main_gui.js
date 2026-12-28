@@ -1,11 +1,49 @@
-/* =========================================================
-   main_gui.html - lógica de la aplicación
-   - Orquesta la app de la siguiente manera
-   - Acceso directo para abrir las tres apps disponibles
-   - Con una flecha para volver a atrás en cada "sub-app"
-   - Guardado de preferencias en el orden en data/preferences.json
-   - Selección de idioma al inicio para las tres apps
-   ========================================================= */
+(function () {
+  "use strict";
 
+  var THEME_KEY = "task_tracker_theme";
+  var LEGACY_THEME_KEY = "deberes_theme";
+  var themeButton = document.getElementById("btn-theme");
 
-/* (cuando vayas a escribir borra esto y escribe desde aquí) */
+  function isValidTheme(theme) {
+    return theme === "dark" || theme === "light";
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    themeButton.textContent = theme === "dark" ? "Modo claro" : "Modo oscuro";
+    themeButton.setAttribute(
+      "aria-label",
+      "Cambiar a modo " + (theme === "dark" ? "claro" : "oscuro")
+    );
+  }
+
+  function readTheme() {
+    var theme = null;
+    try {
+      theme = localStorage.getItem(THEME_KEY);
+      if (!isValidTheme(theme)) {
+        theme = localStorage.getItem(LEGACY_THEME_KEY);
+        if (!isValidTheme(theme)) theme = "dark";
+        localStorage.setItem(THEME_KEY, theme);
+      }
+    } catch (error) {
+      console.error("No se pudo leer o guardar el tema compartido.", error);
+    }
+    return isValidTheme(theme) ? theme : "dark";
+  }
+
+  function toggleTheme() {
+    var current = document.documentElement.getAttribute("data-theme");
+    var next = current === "dark" ? "light" : "dark";
+    applyTheme(next);
+    try {
+      localStorage.setItem(THEME_KEY, next);
+    } catch (error) {
+      console.error("No se pudo guardar el tema compartido.", error);
+    }
+  }
+
+  applyTheme(readTheme());
+  themeButton.addEventListener("click", toggleTheme);
+})();
